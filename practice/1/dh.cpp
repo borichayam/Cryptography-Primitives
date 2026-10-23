@@ -79,6 +79,7 @@ int main() {
         cout << "fail...\n" << endl;
 
 
-    // gpt니가 하면 좋대
+    // 추가: gpt니가 하면 좋대
     gmp_randclear(state);
+    return 0;
 }
